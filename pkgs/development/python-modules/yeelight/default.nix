@@ -19,6 +19,8 @@ buildPythonPackage (finalAttrs: {
     hash = "sha256-TrajX5a67MJhtixjnnCJ4aw5NleNHg0gwAORz0NaXiU=";
   };
 
+  pythonRelaxBuildSystem = [ "flit-core" ];
+
   build-system = [ flit-core ];
 
   dependencies = [ ifaddr ];
